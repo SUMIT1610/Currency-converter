@@ -1,0 +1,23 @@
+Project Overview
+ * Institution: Rungta International Skills University (School of Computer Science and Engineering) — B.Tech CSE
+ * Project Title: Currency Converter (PS No. 38)
+ * Goal: Build a console-based Python 3 application that converts amounts between supported currencies (INR, USD, EUR, GBP) using Indian Rupees (INR) as the intermediate base currency, displaying results rounded to 2 decimal places.
+Core Technical Specifications
+ * Language & Concepts: Python 3 utilizing functions, conditional statements, operators, and dictionaries.
+ * Fixed Exchange Rates (to INR):
+   * 1 USD = 83 INR
+   * 1 EUR = 90 INR
+   * 1 GBP = 105 INR
+ * Key Requirements:
+   * Store all code in a single .py file executable from the console.
+   * Store exchange rates in a dictionary.
+   * Implement modular functions such as convert_to_inr() and convert_currency().
+   * Validate both currency codes and input amounts (rejecting unsupported currencies, non-numeric inputs, and negative numbers).
+Test Cases Covered
+ * Normal Input: Standard conversions (e.g., 166 INR \rightarrow 2.00 USD).
+ * Boundary / Minimum Input: Handling zero values (e.g., 0 USD \rightarrow 0.00 INR).
+ * Invalid Input: Catching unsupported currency codes (JPY), non-numeric strings (abc), and negative values (-50) with clear error messages.
+ * Cross-Currency Scenarios: Multi-step conversions routed through INR (e.g., 100 USD \rightarrow 92.22 EUR, 2 GBP \rightarrow 210.00 INR, 45 EUR \rightarrow 48.80 USD).
+Deliverables & Submission
+ * Implement, test, and debug the code against all four test case categories.
+ * Prepare project documentation/report, upload both the code and report to GitHub, and submit before the deadline.
